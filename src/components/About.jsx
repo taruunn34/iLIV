@@ -83,6 +83,22 @@ const About = () => {
             <p className="text-neutral-500 text-sm sm:text-base leading-7 max-w-2xl mx-auto mt-4">
               iLIV brings brands and digital creators together to transform
               creative ideas into authentic content, meaningful collaborations
+              iLIV brings brands and digital creators together to transform
+              creative ideas into authentic content, meaningful collaborations
+              iLIV brings brands and digital creators together to transform
+              creative ideas into authentic content, meaningful collaborations
+              iLIV brings brands and digital creators together to transform
+              creative ideas into authentic content, meaningful collaborations
+              iLIV brings brands and digital creators together to transform
+              creative ideas into authentic content, meaningful collaborations
+              iLIV brings brands and digital creators together to transform
+              creative ideas into authentic content, meaningful collaborations
+              iLIV brings brands and digital creators together to transform
+              creative ideas into authentic content, meaningful collaborations
+              iLIV brings brands and digital creators together to transform
+              creative ideas into authentic content, meaningful collaborations
+              iLIV brings brands and digital creators together to transform
+              creative ideas into authentic content, meaningful collaborations
               and new opportunities.
             </p>
           </div>

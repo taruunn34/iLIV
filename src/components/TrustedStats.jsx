@@ -185,7 +185,7 @@ const TrustedStats = () => {
             </div>
             <div className="mt-4">
               <div className="text-3xl lg:text-4xl font-extrabold text-neutral-900 tracking-tight">
-                1.4m+
+                1,000+
               </div>
               <p className="text-xs sm:text-sm text-neutral-500 font-medium mt-1">
                 Creators on Platform
@@ -205,7 +205,7 @@ const TrustedStats = () => {
             </div>
             <div className="mt-4">
               <div className="text-3xl lg:text-4xl font-extrabold text-neutral-900 tracking-tight">
-                570,000+
+                500+
               </div>
               <p className="text-xs sm:text-sm text-neutral-500 font-medium mt-1">
                 Brands Registered &amp; Scaling
@@ -274,7 +274,7 @@ const TrustedStats = () => {
             </div>
             <div>
               <div className="text-3xl lg:text-4xl font-extrabold text-neutral-900 tracking-tight">
-                100,000+
+                1,000+
               </div>
               <p className="text-xs sm:text-sm text-neutral-500 font-medium mt-1">
                 Pieces of Reel &amp; UGC Content Delivered
@@ -290,7 +290,7 @@ const TrustedStats = () => {
                 <span>Verified Campaigns</span>
               </div>
               <div className="text-3xl lg:text-4xl font-extrabold text-neutral-900 tracking-tight">
-                48,000+
+                We Are Counting Every Second
               </div>
               <p className="text-xs sm:text-sm text-neutral-500 font-medium mt-1">
                 5-star Reviews from Active Brands

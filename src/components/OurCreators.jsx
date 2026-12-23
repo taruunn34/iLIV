@@ -20,18 +20,16 @@ const categories = [
 ];
 
 const creatorsData = [
-  {
+ {
     id: 1,
-    name: "Nadine Social",
-    handle: "@nadine.social",
-    category: "Lifestyle",
-    location: "Mumbai, IN",
-    reach: "42.5k",
+    name: "Krishna Gogoil",
+    category: "UGC & Content Creator|Beauty | Fashion | Lifestyle |",
+    location: "Mumbai",
+    reach: "20k",
     engagement: "5.9%",
-    rate: "₹8,000+",
-    bio: "Trend-first short videos engineered for maximum retention and brand recall.",
+    bio: "Hi!  I'm Naina from Assam, UGC Creator I create beauty & lifestyle UGC videos.",
     image:
-      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=800&auto=format&fit=crop&q=80",
+      "https://res.cloudinary.com/ceouawlu/image/upload/v1798024822/naina.g82.jpg",
     verified: true,
   },
   {

@@ -20,89 +20,347 @@ const categories = [
 ];
 
 const creatorsData = [
- {
-    id: 1,
-    name: "Krishna Gogoil",
-    category: "UGC & Content Creator|Beauty | Fashion | Lifestyle |",
-    location: "Mumbai",
-    reach: "20k",
-    engagement: "5.9%",
-    bio: "Hi!  I'm Naina from Assam, UGC Creator I create beauty & lifestyle UGC videos.",
-    image:
-      "https://res.cloudinary.com/ceouawlu/image/upload/v1798024822/naina.g82.jpg",
-    verified: true,
+  {
+    "id": 1,
+    "name": "Krishna Gogoi",
+    "category": "Beauty, Lifestyle, UGC",
+    "location": "Assam, India",
+    "reach": "65.9K+",
+    "engagement": "1.5K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798024822/naina.g82.jpg",
+    "verified": false
   },
   {
-    id: 2,
-    name: "Deepika UGC",
-    handle: "@deepika.ugc",
-    category: "Beauty & Skincare",
-    location: "Delhi, IN",
-    reach: "28.5k",
-    engagement: "5.4%",
-    rate: "₹5,000+",
-    bio: "Authentic product demos and clean skincare unboxings built for high-converting ads.",
-    image:
-      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800&auto=format&fit=crop&q=80",
-    verified: true,
+    "id": 2,
+    "name": "Ruchir Teltumde",
+    "category": "Fashion, Lifestyle, Entertainment",
+    "location": "India",
+    "reach": "3K+",
+    "engagement": "2.4K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798026058/ruchirteltumde_.jpg",
+    "verified": false
   },
   {
-    id: 3,
-    name: "Kim Yev Studio",
-    handle: "@kimyev.studio",
-    category: "Fashion",
-    location: "Bengaluru, IN",
-    reach: "17k",
-    engagement: "4.8%",
-    rate: "₹6,500+",
-    bio: "Aesthetic lookbook storytelling that turns everyday scrolls into signature style.",
-    image:
-      "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800&auto=format&fit=crop&q=80",
-    verified: false,
+    "id": 3,
+    "name": "Priyanka Saha",
+    "category": "Lifestyle, Influencer",
+    "location": "Chennai, India",
+    "reach": "28.6K+",
+    "engagement": "3.2K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798027206/p.r.r.i.y.a.n.ka..webp",
+    "verified": false
   },
   {
-    id: 4,
-    name: "Aarav Tech",
-    handle: "@aarav.creates",
-    category: "Tech & UGC",
-    location: "Noida, IN",
-    reach: "64k",
-    engagement: "6.2%",
-    rate: "₹12,000+",
-    bio: "Crisp gadget breakdowns, app walkthroughs, and scroll-stopping hooks for D2C tech.",
-    image:
-      "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=800&auto=format&fit=crop&q=80",
-    verified: true,
+    "id": 4,
+    "name": "Ishita Gupta",
+    "category": "Beauty, Skincare, Wellness, Fitness, Lifestyle",
+    "location": "India",
+    "reach": "23.3K+",
+    "engagement": "1.8K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798027296/livewithishita.jpg",
+    "verified": false
   },
   {
-    id: 5,
-    name: "Disha Collective",
-    handle: "@dishacollective",
-    category: "Lifestyle",
-    location: "Pune, IN",
-    reach: "58k",
-    engagement: "6.7%",
-    rate: "₹10,000+",
-    bio: "High-energy brand stories and honest reviews that Gen-Z audiences actually trust.",
-    image:
-      "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=800&auto=format&fit=crop&q=80",
-    verified: true,
+    "id": 5,
+    "name": "Zainab Boriyawala",
+    "category": "Motherhood, Parenting, Lifestyle",
+    "location": "Dubai, UAE",
+    "reach": "75.9K+",
+    "engagement": "1.4K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798027351/castlewavemum.jpg",
+    "verified": false
   },
   {
-    id: 6,
-    name: "Rohan Fit",
-    handle: "@rohan.moves",
-    category: "Fitness",
-    location: "Hyderabad, IN",
-    reach: "39k",
-    engagement: "5.1%",
-    rate: "₹7,500+",
-    bio: "Practical workout reels, supplement reviews, and daily routine content with high saves.",
-    image:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&auto=format&fit=crop&q=80",
-    verified: false,
+    "id": 6,
+    "name": "Prerna L",
+    "category": "Travel, Lifestyle, UGC",
+    "location": "India",
+    "reach": "69.7K+",
+    "engagement": "7K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798028208/prernuh_.jpg",
+    "verified": false
   },
-];
+  {
+    "id": 7,
+    "name": "Esha Daman",
+    "category": "Fashion, Makeup, Product Reviews",
+    "location": "India",
+    "reach": "9.4K+",
+    "engagement": "7.6K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798028355/barelyalive0.jpg",
+    "verified": false
+  },
+  {
+    "id": 8,
+    "name": "Kathryn wood",
+    "category": "Fitness, Wellness, Lifestyle",
+    "location": "India",
+    "reach": "43.7K+",
+    "engagement": "500+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798028453/hotmomlifts.jpg",
+    "verified": false
+  },
+  {
+    "id": 9,
+    "name": "Shreya narang",
+    "category": "Lifestyle, Fashion, Beauty, Entertainment",
+    "location": "India",
+    "reach": "3.5K+",
+    "engagement": "600+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798028504/s.nrg_.jpg",
+    "verified": false
+  },
+  {
+    "id": 10,
+    "name": "Siddhi Ghaisas",
+    "category": "Acting, Modeling, UGC",
+    "location": "Mumbai, India",
+    "reach": "22.8K+",
+    "engagement": "3K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798028566/siddhighaisas.jpg",
+    "verified": false
+  },
+  {
+    "id": 11,
+    "name": "Sampada Rokade",
+    "category": "Tech, UGC",
+    "location": "India",
+    "reach": "52.2K+",
+    "engagement": "7.8K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798028717/sam_ugccreator01.jpg",
+    "verified": false
+  },
+  {
+    "id": 12,
+    "name": "Tushi Banik",
+    "category": "Skincare, Beauty, Fashion, Lifestyle",
+    "location": "India",
+    "reach": "3.2K+",
+    "engagement": "1.8K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798028806/tushii_banik.jpg",
+    "verified": false
+  },
+  {
+    "id": 13,
+    "name": "Anshika Tiwari",
+    "category": "Fashion, Lifestyle, UGC, Beauty",
+    "location": "India",
+    "reach": "20.8K+",
+    "engagement": "7K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798028870/theanshikatiwari.jpg",
+    "verified": false
+  },
+  {
+    "id": 14,
+    "name": "Srishti goyal",
+    "category": "Fashion, Lifestyle",
+    "location": "India",
+    "reach": "43.4K+",
+    "engagement": "2.9K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798028962/thatsrishtea.jpg",
+    "verified": false
+  },
+  {
+    "id": 15,
+    "name": "Shweta Bharati",
+    "category": "Lifestyle, Fashion, Beauty",
+    "location": "India",
+    "reach": "46.4K+",
+    "engagement": "7.6K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029048/softluna_28.jpg",
+    "verified": false
+  },
+  {
+    "id": 16,
+    "name": "Tejaswini B K",
+    "category": "Lifestyle, Entertainment",
+    "location": "India",
+    "reach": "28.9K+",
+    "engagement": "100+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029115/teju__.29.jpg",
+    "verified": false
+  },
+  {
+    "id": 17,
+    "name": "Nishtha Bajaj",
+    "category": "Beauty, Makeup, Skincare, Fashion, Lifestyle, Food",
+    "location": "India",
+    "reach": "78.2K+",
+    "engagement": "2.1K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029230/its_nishh.7.webp",
+    "verified": false
+  },
+  {
+    "id": 18,
+    "name": "Alfisha",
+    "category": "UGC, Product Content",
+    "location": "India",
+    "reach": "71.9K+",
+    "engagement": "5.5K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029290/ugc._.vibes.jpg",
+    "verified": false
+  },
+  {
+    "id": 19,
+    "name": "Rini Kundu",
+    "category": "Beauty, Fashion, Lifestyle, UGC, Voiceover",
+    "location": "West Bengal, India",
+    "reach": "35.3K+",
+    "engagement": "3.6K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029491/chaikimalaiii.webp",
+    "verified": false
+  },
+  {
+    "id": 20,
+    "name": "Tanya baghel",
+    "category": "Medical, Lifestyle",
+    "location": "India",
+    "reach": "16.4K+",
+    "engagement": "2.8K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029579/tanyabaghelofficial.jpg",
+    "verified": false
+  },
+  {
+    "id": 21,
+    "name": "Riya Chawhan",
+    "category": "Lifestyle, Skincare, Haircare, Beauty, Entertainment, Fashion",
+    "location": "India",
+    "reach": "98.5K+",
+    "engagement": "4.4K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029669/riyachawhann.jpg",
+    "verified": false
+  },
+  {
+    "id": 22,
+    "name": "kritika sharma",
+    "category": "Lifestyle, Makeup, Skincare",
+    "location": "India",
+    "reach": "10.9K+",
+    "engagement": "1.2K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029727/kirtiiiiii_x.jpg",
+    "verified": false
+  },
+  {
+    "id": 23,
+    "name": "Yuvkshi Patil",
+    "category": "Lifestyle, Fashion, Beauty, Travel",
+    "location": "India",
+    "reach": "39.4K+",
+    "engagement": "1.3K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029790/yuvkshiipatil23.jpg",
+    "verified": false
+  },
+  {
+    "id": 24,
+    "name": "Karuna Singh",
+    "category": "Lifestyle, UGC, Beauty, Fashion",
+    "location": "India",
+    "reach": "37.2K+",
+    "engagement": "4.5K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029839/karu.naaa__.jpg",
+    "verified": false
+  },
+  {
+    "id": 25,
+    "name": "Alishbaa",
+    "category": "Fashion, Outfit Content",
+    "location": "India",
+    "reach": "62.3K+",
+    "engagement": "3.4K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029897/_7x_.jk.jpg",
+    "verified": false
+  },
+  {
+    "id": 26,
+    "name": "Akshita",
+    "category": "Fashion, Makeup",
+    "location": "India",
+    "reach": "83.1K+",
+    "engagement": "600+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798029948/akshitadhamija_.jpg",
+    "verified": false
+  },
+  {
+    "id": 27,
+    "name": "Nitika kumari",
+    "category": "Lifestyle, Fashion, Beauty, Skincare",
+    "location": "India",
+    "reach": "75.2K+",
+    "engagement": "5.9K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798030032/nitikaa.____.jpg",
+    "verified": false
+  },
+  {
+    "id": 28,
+    "name": "Kim Smith",
+    "category": "Product Reviews",
+    "location": "India",
+    "reach": "55.4K+",
+    "engagement": "1.6K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798030078/kimmer1999.jpg",
+    "verified": false
+  },
+  {
+    "id": 29,
+    "name": "Triyanto Wibowo",
+    "category": "AI Creator",
+    "location": "India",
+    "reach": "94.9K+",
+    "engagement": "4.9K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798030269/triyanto.wibowo1986.jpg",
+    "verified": false
+  },
+  {
+    "id": 30,
+    "name": "Anu Adhikari",
+    "category": "UGC, Collaborations",
+    "location": "India",
+    "reach": "8.5K+",
+    "engagement": "7.1K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798030315/anucare8.jpg",
+    "verified": false
+  },
+  {
+    "id": 31,
+    "name": "Chong Xin Zhen",
+    "category": "Lifestyle, Beauty, Fashion, UGC",
+    "location": "Malaysia",
+    "reach": "30.5K+",
+    "engagement": "4.7K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798030394/chongxinzhen.jpg",
+    "verified": false
+  },
+  {
+    "id": 32,
+    "name": "Khushbu Panth",
+    "category": "Lifestyle, Fashion, UGC",
+    "location": "India",
+    "reach": "59.6K+",
+    "engagement": "2.5K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798030473/khushi_bornsindhi.jpg",
+    "verified": false
+  },
+  {
+    "id": 33,
+    "name": "Pallavi Shelke",
+    "category": "Travel, UGC",
+    "location": "Pune, India",
+    "reach": "72.6K+",
+    "engagement": "900+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798030562/travel_with_oro.jpg",
+    "verified": false
+  },
+  {
+    "id": 34,
+    "name": "Pranjali Korgaonkar",
+    "category": "Content Strategist |Modelling | Writer - Personal Reflections| Travel | ",
+    "location": " India",
+    "reach": "5.1K+",
+    "engagement": "4.3K+",
+    "image": "https://res.cloudinary.com/ceouawlu/image/upload/v1798030927/pranjali0805.jpg",
+    "verified": false
+  }
+]
 
 const OurCreators = ({ onBookCreator }) => {
   const [activeCategory, setActiveCategory] = useState("All");
